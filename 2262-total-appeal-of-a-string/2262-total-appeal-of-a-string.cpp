@@ -6,7 +6,7 @@ public:
 
         long long ans = 0;
         for (int n = s.size(), i = 0; i < n; ++i) {
-            long long starts = i - exchange(last[s[i] - 'a'], i);  // read the old position, store the new one
+            long long starts = i - exchange(last[s[i] - 'a'], i);  
             long long ends = n - i;
             ans += starts * ends;
         }
